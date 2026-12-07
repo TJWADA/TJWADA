@@ -4,7 +4,7 @@ When "I wish there was an app for this", I build that thing.
 
 ## Featured
 
-### [BetterReminders](https://github.com/TJWADA/BetterReminders)
+### [Reminders++](https://github.com/TJWADA/RemindersPlusPlus)
 iOS reminder app that captures spoken tasks from the iPhone Action Button, transcribes them on-device with Apple Speech, and stores them locally in SwiftData. OpenAI extracts metadata — descriptions, due dates, and priority — and categorizes reminders into user-created lists.
 
 Swift · SwiftUI · SwiftData · Speech · OpenAI
